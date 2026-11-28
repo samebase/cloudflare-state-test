@@ -21,4 +21,4 @@ jobs:
       node-version: "26"
     secrets:
       ALCHEMY_ENV: |
-        CONVEX_ACCESS_TOKEN=${{ secrets.VERIFY_SECRET_THAT_IS_NOT_SET }}
+        CONVEX_ACCESS_TOKEN: not-a-secret
