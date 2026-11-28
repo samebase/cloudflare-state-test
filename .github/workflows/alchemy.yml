@@ -14,12 +14,11 @@ on:
 permissions: { contents: read }
 jobs:
   alchemy:
-    uses: samebase/samebase/.github/workflows/alchemy-deploy.yml@bbdd3934972b842de8280206efcaa49288bf8413
+    uses: samebase/samebase/.github/workflows/alchemy-deploy.yml@d933d422bda08ba160a775708baf08fe43eccbb9
     permissions: { contents: write, pull-requests: write }
     with:
       adopt: ${{ inputs.adopt == true }}
       node-version: "26"
     secrets:
       ALCHEMY_ENV: |
-        CONVEX_ACCESS_TOKEN=${{ secrets.CONVEX_ACCESS_TOKEN }}
-        ALCHEMY_GITHUB_STATE_KEY=${{ secrets.ALCHEMY_GITHUB_STATE_KEY }}
+        CONVEX_ACCESS_TOKEN=${{ secrets.VERIFY_SECRET_THAT_IS_NOT_SET }}
