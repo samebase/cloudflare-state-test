@@ -1,5 +1,5 @@
 {
-  "status": "updating",
+  "status": "updated",
   "fqn": "Deployment",
   "logicalId": "Deployment",
   "instanceId": "052d845d7445b1399f7edd1912e74c88",
@@ -40,61 +40,11 @@
     "previewName": "pr-15",
     "url": "https://energized-oriole-865.convex.cloud",
     "siteUrl": "https://energized-oriole-865.convex.site",
-    "hash": "071183d25945ca883c2e78bfcb1ef5a4f02e12757e712bd3e8faee56cd6b7e6a",
+    "hash": "2987517e223364c7b02d11746b00d1a76e5c5c721ae76ab1d148f1b41154191f",
     "envNames": []
   },
-  "providerVersion": 0,
   "bindings": [],
+  "providerVersion": 0,
   "downstream": [],
-  "old": {
-    "status": "created",
-    "fqn": "Deployment",
-    "logicalId": "Deployment",
-    "instanceId": "052d845d7445b1399f7edd1912e74c88",
-    "resourceType": "Convex.Deployment",
-    "props": {
-      "project": {
-        "projectId": 3426180,
-        "slug": "cloudflare-state-test",
-        "name": "cloudflare-state-test",
-        "teamId": 38516,
-        "prodDeploymentName": "elated-clam-974",
-        "prodDeploymentUrl": "https://elated-clam-974.convex.cloud"
-      },
-      "type": "preview",
-      "name": "pr-15",
-      "source": {
-        "path": "./convex",
-        "command": [
-          "node",
-          "--run",
-          "deploy"
-        ],
-        "include": [
-          "src/**",
-          "public/**",
-          "scripts/**",
-          "vite.config.ts",
-          "tsconfig*.json"
-        ]
-      },
-      "rootDir": "."
-    },
-    "attr": {
-      "projectId": 3426180,
-      "type": "preview",
-      "name": "energized-oriole-865",
-      "reference": "preview/pr-15",
-      "previewName": "pr-15",
-      "url": "https://energized-oriole-865.convex.cloud",
-      "siteUrl": "https://energized-oriole-865.convex.site",
-      "hash": "071183d25945ca883c2e78bfcb1ef5a4f02e12757e712bd3e8faee56cd6b7e6a",
-      "envNames": []
-    },
-    "bindings": [],
-    "providerVersion": 0,
-    "downstream": [],
-    "removalPolicy": "destroy"
-  },
   "removalPolicy": "destroy"
 }
