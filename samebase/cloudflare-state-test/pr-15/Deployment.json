@@ -1,5 +1,5 @@
 {
-  "status": "creating",
+  "status": "created",
   "fqn": "Deployment",
   "logicalId": "Deployment",
   "instanceId": "052d845d7445b1399f7edd1912e74c88",
@@ -32,8 +32,19 @@
     },
     "rootDir": "."
   },
-  "providerVersion": 0,
+  "attr": {
+    "projectId": 3426180,
+    "type": "preview",
+    "name": "energized-oriole-865",
+    "reference": "preview/pr-15",
+    "previewName": "pr-15",
+    "url": "https://energized-oriole-865.convex.cloud",
+    "siteUrl": "https://energized-oriole-865.convex.site",
+    "hash": "071183d25945ca883c2e78bfcb1ef5a4f02e12757e712bd3e8faee56cd6b7e6a",
+    "envNames": []
+  },
   "bindings": [],
+  "providerVersion": 0,
   "downstream": [],
   "removalPolicy": "destroy"
 }
