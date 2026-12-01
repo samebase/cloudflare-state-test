@@ -22,7 +22,7 @@ export default Alchemy.Stack(
   repository,
   {
     providers: Convex.providers(),
-    state: Convex.withRunRecord(GitHubState.state()),
+    state: withRunRecord(GitHubState.state()),
   },
   program,
 );
