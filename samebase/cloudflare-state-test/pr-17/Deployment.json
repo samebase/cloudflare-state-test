@@ -1,5 +1,5 @@
 {
-  "status": "creating",
+  "status": "created",
   "fqn": "Deployment",
   "logicalId": "Deployment",
   "instanceId": "824fe9eabeebd943a795f8f6d0509202",
@@ -32,8 +32,19 @@
     },
     "rootDir": "."
   },
-  "providerVersion": 0,
+  "attr": {
+    "projectId": 3426180,
+    "type": "preview",
+    "name": "famous-mule-518",
+    "reference": "preview/pr-17",
+    "previewName": "pr-17",
+    "url": "https://famous-mule-518.convex.cloud",
+    "siteUrl": "https://famous-mule-518.convex.site",
+    "hash": "8a8f286f543626a3ced49c5a0bb7985cebedbc4c8014f296328e55800659e8c0",
+    "envNames": []
+  },
   "bindings": [],
+  "providerVersion": 0,
   "downstream": [],
   "removalPolicy": "destroy"
 }
