@@ -1,16 +1,21 @@
 {
   "url": "https://elated-clam-974.convex.site",
-  "samebase.run": {
-    "version": 2,
-    "repositoryId": "1455706513",
-    "repositoryOwnerId": "285392744",
-    "repositoryName": "samebase/cloudflare-state-test",
+  "__deployment_run__": {
+    "version": 1,
+    "recordedAt": "2026-12-01T18:21:09.455Z",
     "stackFile": "alchemy.run.ts",
-    "branch": "main",
-    "pullRequest": null,
-    "headCommit": "fe4324e1910e955ee0e34348c0d66c235f4c3a9c",
-    "runUrl": "https://github.com/samebase/cloudflare-state-test/actions/runs/46192447540/attempts/1",
-    "source": "github-actions",
-    "recordedAt": "2026-11-28T21:37:30.533Z"
+    "repository": {
+      "provider": "github",
+      "serverUrl": "https://github.com",
+      "id": "1455706513",
+      "ownerId": "285392744",
+      "name": "samebase/cloudflare-state-test"
+    },
+    "commit": "a07a3ad4af5230f98f0ed1ccb7d3e3ec9baa10c3",
+    "ref": "refs/heads/main",
+    "ci": {
+      "system": "github-actions",
+      "url": "https://github.com/samebase/cloudflare-state-test/actions/runs/46713480791/attempts/1"
+    }
   }
 }
