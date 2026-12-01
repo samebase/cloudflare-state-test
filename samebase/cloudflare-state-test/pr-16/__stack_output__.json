@@ -1,0 +1,26 @@
+{
+  "url": "https://pleasant-lemming-557.convex.site",
+  "__deployment_run__": {
+    "version": 1,
+    "recordedAt": "2026-12-01T18:10:05.947Z",
+    "stackFile": "alchemy.run.ts",
+    "repository": {
+      "provider": "github",
+      "serverUrl": "https://github.com",
+      "id": "1455706513",
+      "ownerId": "285392744",
+      "name": "samebase/cloudflare-state-test"
+    },
+    "commit": "432ccbbb0be952782d98148d1fbcb2a7bcb04b28",
+    "ref": "refs/heads/deployment-run",
+    "change": {
+      "id": "16",
+      "url": "https://github.com/samebase/cloudflare-state-test/pull/16",
+      "headCommit": "432ccbbb0be952782d98148d1fbcb2a7bcb04b28"
+    },
+    "ci": {
+      "system": "github-actions",
+      "url": "https://github.com/samebase/cloudflare-state-test/actions/runs/46711304256/attempts/1"
+    }
+  }
+}
