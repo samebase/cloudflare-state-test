@@ -1,16 +1,26 @@
 {
   "url": "https://energized-oriole-865.convex.site",
-  "samebase.run": {
-    "version": 2,
-    "repositoryId": "1455706513",
-    "repositoryOwnerId": "285392744",
-    "repositoryName": "samebase/cloudflare-state-test",
+  "__deployment_run__": {
+    "version": 1,
+    "recordedAt": "2026-12-02T22:13:50.524Z",
     "stackFile": "alchemy.run.ts",
-    "branch": "renovate/lock-file-maintenance",
-    "pullRequest": 15,
-    "headCommit": "4a28824707e3a1b74e7d53c7166a11cdcbcd28e7",
-    "runUrl": "https://github.com/samebase/cloudflare-state-test/actions/runs/46534965602/attempts/1",
-    "source": "github-actions",
-    "recordedAt": "2026-11-30T23:16:30.582Z"
+    "repository": {
+      "provider": "github",
+      "serverUrl": "https://github.com",
+      "id": "1455706513",
+      "ownerId": "285392744",
+      "name": "samebase/cloudflare-state-test"
+    },
+    "commit": "9edd0956e96048f9291b829f6866da4345986c96",
+    "ref": "refs/heads/renovate/lock-file-maintenance",
+    "change": {
+      "id": "15",
+      "url": "https://github.com/samebase/cloudflare-state-test/pull/15",
+      "headCommit": "9edd0956e96048f9291b829f6866da4345986c96"
+    },
+    "ci": {
+      "system": "github-actions",
+      "url": "https://github.com/samebase/cloudflare-state-test/actions/runs/46982600251/attempts/1"
+    }
   }
 }
