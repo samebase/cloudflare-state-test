@@ -1,5 +1,5 @@
 {
-  "status": "creating",
+  "status": "created",
   "fqn": "Deployment",
   "logicalId": "Deployment",
   "instanceId": "70c9b4ef5ba389dcde0c5295db515843",
@@ -32,8 +32,19 @@
     },
     "rootDir": "."
   },
-  "providerVersion": 0,
+  "attr": {
+    "projectId": 3426180,
+    "type": "preview",
+    "name": "vibrant-caiman-842",
+    "reference": "preview/pr-18",
+    "previewName": "pr-18",
+    "url": "https://vibrant-caiman-842.convex.cloud",
+    "siteUrl": "https://vibrant-caiman-842.convex.site",
+    "hash": "6ee398e946722f619ed23bcab95aedc6a9ed436d4ab803794b42c9cf8e787075",
+    "envNames": []
+  },
   "bindings": [],
+  "providerVersion": 0,
   "downstream": [],
   "removalPolicy": "destroy"
 }
