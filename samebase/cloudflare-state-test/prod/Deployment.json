@@ -1,5 +1,5 @@
 {
-  "status": "updating",
+  "status": "updated",
   "fqn": "Deployment",
   "logicalId": "Deployment",
   "instanceId": "54db56d449ba3346ef82179abbb36e60",
@@ -38,59 +38,11 @@
     "reference": "production",
     "url": "https://elated-clam-974.convex.cloud",
     "siteUrl": "https://elated-clam-974.convex.site",
-    "hash": "485d4f8c52ce591f341c239348e5e76952c0a10efeb5dc4367bcc595d495bbe3",
+    "hash": "1e814d1bce0fa0959a4b5e6bb1ee93912d261062ad871e9d9206c9e4dff9a103",
     "envNames": []
   },
-  "providerVersion": 0,
   "bindings": [],
+  "providerVersion": 0,
   "downstream": [],
-  "old": {
-    "status": "updated",
-    "fqn": "Deployment",
-    "logicalId": "Deployment",
-    "instanceId": "54db56d449ba3346ef82179abbb36e60",
-    "resourceType": "Convex.Deployment",
-    "props": {
-      "project": {
-        "projectId": 3426180,
-        "slug": "cloudflare-state-test",
-        "name": "cloudflare-state-test",
-        "teamId": 38516,
-        "prodDeploymentName": "elated-clam-974",
-        "prodDeploymentUrl": "https://elated-clam-974.convex.cloud"
-      },
-      "type": "prod",
-      "source": {
-        "path": "./convex",
-        "command": [
-          "node",
-          "--run",
-          "deploy"
-        ],
-        "include": [
-          "src/**",
-          "public/**",
-          "scripts/**",
-          "vite.config.ts",
-          "tsconfig*.json"
-        ]
-      },
-      "rootDir": "."
-    },
-    "attr": {
-      "projectId": 3426180,
-      "type": "prod",
-      "name": "elated-clam-974",
-      "reference": "production",
-      "url": "https://elated-clam-974.convex.cloud",
-      "siteUrl": "https://elated-clam-974.convex.site",
-      "hash": "485d4f8c52ce591f341c239348e5e76952c0a10efeb5dc4367bcc595d495bbe3",
-      "envNames": []
-    },
-    "bindings": [],
-    "providerVersion": 0,
-    "downstream": [],
-    "removalPolicy": "retain"
-  },
   "removalPolicy": "retain"
 }
