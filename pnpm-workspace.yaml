@@ -17,12 +17,12 @@ overrides:
   # Version floors from samebase/base's supply-chain checks.
   "@hono/node-server": 2.1.11
   "@modelcontextprotocol/sdk": 1.32.2
-  "brace-expansion@5": 5.0.13
+  "brace-expansion@5": 5.1.0
   browserslist: 4.29.6
   cross-spawn: 7.1.2
-  fast-uri: 4.2.3
-  hono: 4.13.19
-  ip-address: 10.7.6
+  fast-uri: 4.2.4
+  hono: 4.13.23
+  ip-address: 10.7.7
   js-yaml: 5.5.0
   nanoid: 6.0.2
   postcss: "^8.5.23"
@@ -32,15 +32,15 @@ overrides:
   seroval: 1.8.2
   source-map-js: 1.2.4
   tinypool: 2.2.0
-  "undici@7": 8.13.1
-  "undici@8": 8.13.1
+  "undici@7": 8.14.0
+  "undici@8": 8.14.0
   vite: "catalog:"
   vitest: "catalog:"
-  ws: 8.23.0
+  ws: 8.23.1
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@8.3.8000
-  vitest: 5.1.1
-  vite-plus: 1.7.0
+  vite: npm:@voidzero-dev/vite-plus-core@8.3.8001
+  vitest: 5.1.2
+  vite-plus: 1.8.0
 peerDependencyRules:
   allowAny:
     - vite
