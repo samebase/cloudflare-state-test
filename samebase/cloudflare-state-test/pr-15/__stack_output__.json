@@ -1,8 +1,8 @@
 {
-  "url": "https://energized-oriole-865.convex.site",
+  "url": "https://calculating-condor-882.convex.site",
   "__deployment_run__": {
     "version": 1,
-    "recordedAt": "2026-12-10T02:29:06.994Z",
+    "recordedAt": "2026-12-18T17:54:00.803Z",
     "stackFile": "alchemy.run.ts",
     "repository": {
       "provider": "github",
@@ -11,16 +11,16 @@
       "ownerId": "285392744",
       "name": "samebase/cloudflare-state-test"
     },
-    "commit": "05e7c3bdd41d17143b9a49bec9af0bbfb3e17d68",
+    "commit": "e90d9285ed808d367df70d97019e7f551191fc83",
     "ref": "refs/heads/renovate/lock-file-maintenance",
     "change": {
       "id": "15",
       "url": "https://github.com/samebase/cloudflare-state-test/pull/15",
-      "headCommit": "05e7c3bdd41d17143b9a49bec9af0bbfb3e17d68"
+      "headCommit": "e90d9285ed808d367df70d97019e7f551191fc83"
     },
     "ci": {
       "system": "github-actions",
-      "url": "https://github.com/samebase/cloudflare-state-test/actions/runs/48456692367/attempts/1"
+      "url": "https://github.com/samebase/cloudflare-state-test/actions/runs/50354200322/attempts/1"
     }
   }
 }
