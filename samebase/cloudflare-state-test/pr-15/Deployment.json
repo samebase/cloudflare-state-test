@@ -1,5 +1,5 @@
 {
-  "status": "updating",
+  "status": "updated",
   "fqn": "Deployment",
   "logicalId": "Deployment",
   "instanceId": "052d845d7445b1399f7edd1912e74c88",
@@ -35,66 +35,16 @@
   "attr": {
     "projectId": 3426180,
     "type": "preview",
-    "name": "energized-oriole-865",
+    "name": "calculating-condor-882",
     "reference": "preview/pr-15",
     "previewName": "pr-15",
-    "url": "https://energized-oriole-865.convex.cloud",
-    "siteUrl": "https://energized-oriole-865.convex.site",
-    "hash": "bf705dc0623359ae74a1071ae23dffc1b976eab3a73b77fb11c908690b1c4dfc",
+    "url": "https://calculating-condor-882.convex.cloud",
+    "siteUrl": "https://calculating-condor-882.convex.site",
+    "hash": "d29cb126daba1500a38ccf0e89260fffee5df2e9271393cb1740e7368de89191",
     "envNames": []
   },
-  "providerVersion": 0,
   "bindings": [],
+  "providerVersion": 0,
   "downstream": [],
-  "old": {
-    "status": "updated",
-    "fqn": "Deployment",
-    "logicalId": "Deployment",
-    "instanceId": "052d845d7445b1399f7edd1912e74c88",
-    "resourceType": "Convex.Deployment",
-    "props": {
-      "project": {
-        "projectId": 3426180,
-        "slug": "cloudflare-state-test",
-        "name": "cloudflare-state-test",
-        "teamId": 38516,
-        "prodDeploymentName": "elated-clam-974",
-        "prodDeploymentUrl": "https://elated-clam-974.convex.cloud"
-      },
-      "type": "preview",
-      "name": "pr-15",
-      "source": {
-        "path": "./convex",
-        "command": [
-          "node",
-          "--run",
-          "deploy"
-        ],
-        "include": [
-          "src/**",
-          "public/**",
-          "scripts/**",
-          "vite.config.ts",
-          "tsconfig*.json"
-        ]
-      },
-      "rootDir": "."
-    },
-    "attr": {
-      "projectId": 3426180,
-      "type": "preview",
-      "name": "energized-oriole-865",
-      "reference": "preview/pr-15",
-      "previewName": "pr-15",
-      "url": "https://energized-oriole-865.convex.cloud",
-      "siteUrl": "https://energized-oriole-865.convex.site",
-      "hash": "bf705dc0623359ae74a1071ae23dffc1b976eab3a73b77fb11c908690b1c4dfc",
-      "envNames": []
-    },
-    "bindings": [],
-    "providerVersion": 0,
-    "downstream": [],
-    "removalPolicy": "destroy"
-  },
   "removalPolicy": "destroy"
 }
