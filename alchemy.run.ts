@@ -11,7 +11,8 @@
 // The stack is named after the repository, `owner/name`, and its Convex project after `name`. The
 // state of every stage is on the branch `alchemy-state-store` of this repository, which
 // GitHubState.state() creates on the first run. It writes with GITHUB_TOKEN and seals each secret
-// with the key ALCHEMY_GITHUB_STATE_KEY. Every run needs the team token CONVEX_ACCESS_TOKEN, or a Convex CLI
+// with Alchemy's passphrase encryption (ALCHEMY_STATE_PASSPHRASE).
+// Every run needs the team token CONVEX_ACCESS_TOKEN, or a Convex CLI
 // login (`npx convex login`) on a development machine; it mints the deploy keys itself. The token
 // names its team; with the Convex CLI login, the team is the team of the deployment that .env.local
 // selects.
@@ -25,7 +26,9 @@ import { withRunRecord } from "@samebase/alchemy-kit/run-record";
 import * as Alchemy from "alchemy";
 import { adopt } from "alchemy/AdoptPolicy";
 import * as RemovalPolicy from "alchemy/RemovalPolicy";
+import { passphraseEncryption } from "alchemy/State/PassphraseEncryption";
 import * as Effect from "effect/Effect";
+import * as Layer from "effect/Layer";
 
 /** The GitHub repository, `owner/name`: GITHUB_REPOSITORY in Actions, else the origin remote. */
 const repository =
@@ -44,7 +47,9 @@ export default Alchemy.Stack(
   repository,
   {
     providers: Convex.providers(),
-    state: withRunRecord(GitHubState.state()),
+    state: withRunRecord(
+      GitHubState.state().pipe(Layer.provide(passphraseEncryption()), Layer.orDie),
+    ),
   },
   Effect.gen(function* () {
     const { stage } = yield* Alchemy.Stack;

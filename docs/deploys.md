@@ -16,13 +16,14 @@ and the short-lived deploy keys of each run. No deploy key is stored anywhere.
 The stack is named after the repository, `owner/name` (`GITHUB_REPOSITORY`, or the origin remote in
 development), and so is its Convex project. Every run, in CI or local, keeps the state of its stage
 on the branch `alchemy-state-store` of this repository, which the first run creates, under the stack
-name: one JSON file for each resource, with each secret sealed by the key
-`ALCHEMY_GITHUB_STATE_KEY`. The stage `prod` owns the project, and `alchemy destroy --stage prod`
-deletes it. A deploy holds the lock of its stage on the branch `alchemy-state-store-lock`, so a
+name. Alchemy writes one file per resource. It encrypts secrets with the passphrase from
+`ALCHEMY_STATE_PASSPHRASE` before the store sends the file to GitHub. The stage `prod` owns the
+project, and `alchemy destroy --stage prod` deletes it. A deploy holds the lock of its stage on
+the branch `alchemy-state-store-lock`, so a
 second deploy of the same stage fails at once; the workflow also queues the runs of one stage. See
 the [store's README](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit#github-state-store).
 
-A local run needs `GITHUB_TOKEN` and `ALCHEMY_GITHUB_STATE_KEY` in its environment, and uses
+A local run needs `GITHUB_TOKEN` and `ALCHEMY_STATE_PASSPHRASE` in its environment, and uses
 `npx convex login` when `CONVEX_ACCESS_TOKEN` is not set:
 
 ```sh
