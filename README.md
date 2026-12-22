@@ -3,8 +3,8 @@
 An example app that [Alchemy v2](https://alchemy.run) deploys, with its Alchemy state in this
 repository, on the branch
 [`alchemy-state-store`](https://github.com/samebase/cloudflare-state-test/tree/alchemy-state-store).
-The state needs no bucket, no database, and no extra account: the repository and the `GITHUB_TOKEN`
-of the run are enough.
+GitHub Actions writes state with its own `GITHUB_TOKEN`. Alchemy encrypts secrets before they
+reach GitHub. You need a repository secret for the passphrase and no separate storage service.
 
 [Live site](https://elated-clam-974.convex.site) ·
 [The state](https://github.com/samebase/cloudflare-state-test/tree/alchemy-state-store) ·
@@ -13,27 +13,29 @@ of the run are enough.
 
 ## The whole setup
 
-One line in [`alchemy.run.ts`](./alchemy.run.ts) gives the stack its state store (shortened here):
+The [stack](./alchemy.run.ts) supplies Alchemy's passphrase encryption to the GitHub store.
+These are the imports and the state setting to use in a stack.
 
 ```ts
 import * as GitHubState from "@samebase/alchemy-kit/github-state";
+import { withRunRecord } from "@samebase/alchemy-kit/run-record";
+import { passphraseEncryption } from "alchemy/State/PassphraseEncryption";
+import * as Layer from "effect/Layer";
 
-export default Alchemy.Stack(
-  repository,
-  {
-    providers: Convex.providers(),
-    state: withRunRecord(GitHubState.state()),
-  },
-  program,
+const state = withRunRecord(
+  GitHubState.state().pipe(Layer.provide(passphraseEncryption()), Layer.orDie),
 );
 ```
 
-`withRunRecord` adds the commit and the run to each stage output. The store works without it.
+Pass `state` alongside `providers` in `Alchemy.Stack`. The optional `withRunRecord` wrapper adds
+the commit and the workflow run to each stage output.
 
-The workflow [`alchemy.yml`](./.github/workflows/alchemy.yml) gives each run two things:
+The [deploy](./.github/workflows/alchemy.yml) and [destroy](./.github/workflows/destroy.yml)
+workflows use the same settings for state.
 
 - `permissions: contents: write`, so the run writes the branch with its own `GITHUB_TOKEN`.
-- The repository secret `ALCHEMY_GITHUB_STATE_KEY`, which seals each secret in the state.
+- The repository secret `ALCHEMY_STATE_PASSPHRASE`. Generate it once and keep a backup. A different
+  passphrase cannot open existing encrypted files.
 
 The first deploy made the two branches. The
 [quick start](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit#quick-start) has
@@ -42,11 +44,13 @@ the same steps for your repository.
 ## Where to look
 
 - **[The state](https://github.com/samebase/cloudflare-state-test/tree/alchemy-state-store)** is one
-  JSON file for each resource, `{stack}/{stage}/{resource}.json`.
-  [`prod/IdentityHubClient.json`](https://github.com/samebase/cloudflare-state-test/blob/alchemy-state-store/samebase/cloudflare-state-test/prod/IdentityHubClient.json)
-  is plain JSON, and its client secret is sealed with AES-256-GCM.
+  file for each resource.
+  [The production project](https://github.com/samebase/cloudflare-state-test/blob/alchemy-state-store/samebase/cloudflare-state-test/prod/Project.json)
+  is plain JSON. Files with secrets written by kit 0.16.0 start with an `alchemy:sealed:1:` header
+  followed by JSON. The separate `github-state-spike` experiment and the state branch's original
+  README use the [older format](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit#upgrade-from-versions-before-0160).
 - **[Each write is a commit](https://github.com/samebase/cloudflare-state-test/commits/alchemy-state-store)**
-  that names what it changed, such as `samebase/cloudflare-state-test prod: set Site`.
+  that names what it changed, such as `samebase/cloudflare-state-test prod: set Deployment`.
 - **[The lock](https://github.com/samebase/cloudflare-state-test/commits/alchemy-state-store-lock)**
   of each stage is on the branch `alchemy-state-store-lock`. A second deploy of the same stage
   fails at once.
@@ -64,8 +68,8 @@ the same steps for your repository.
   the store reads the new head and tries again.
 - The lock is a lease file. A deploy renews it while it runs, and it ends after 60 seconds if the
   deploy stops without a release.
-- The sealing of secrets is the package's own until Alchemy releases state encryption
-  ([alchemy-run/alchemy#3167](https://github.com/alchemy-run/alchemy/pull/3167)).
+- Kit 0.16.0 uses [Alchemy's state encryption](https://github.com/alchemy-run/alchemy/pull/3167).
+  Only values marked as secrets are encrypted. All other state is public in this repository.
 
 The [package's README](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit#limits)
 has the limits, and
@@ -78,7 +82,7 @@ The app is the [samebase/base](https://github.com/samebase/base) starter: a publ
 [Convex](https://convex.dev), with Google sign-in on every pull request preview. Its README has the
 app, the sign-in, and local development.
 
-One thing differs here: a local `alchemy` run needs `GITHUB_TOKEN` and `ALCHEMY_GITHUB_STATE_KEY` in
+One thing differs here: a local `alchemy` run needs `GITHUB_TOKEN` and `ALCHEMY_STATE_PASSPHRASE` in
 its environment. See
 [From your laptop](https://github.com/samebase/samebase/tree/main/packages/alchemy-kit#from-your-laptop).
 

@@ -16,4 +16,4 @@ jobs:
     secrets:
       ALCHEMY_ENV: |
         CONVEX_ACCESS_TOKEN=${{ secrets.CONVEX_ACCESS_TOKEN }}
-        ALCHEMY_GITHUB_STATE_KEY=${{ secrets.ALCHEMY_GITHUB_STATE_KEY }}
+        ALCHEMY_STATE_PASSPHRASE=${{ secrets.ALCHEMY_STATE_PASSPHRASE }}
