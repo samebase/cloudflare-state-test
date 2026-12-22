@@ -1,0 +1,26 @@
+{
+  "url": "https://insightful-eagle-584.convex.site",
+  "__deployment_run__": {
+    "version": 1,
+    "recordedAt": "2026-12-22T20:55:34.069Z",
+    "stackFile": "alchemy.run.ts",
+    "repository": {
+      "provider": "github",
+      "serverUrl": "https://github.com",
+      "id": "1455706513",
+      "ownerId": "285392744",
+      "name": "samebase/cloudflare-state-test"
+    },
+    "commit": "362d6fcb3c9d10bbaa9195cdaaa1562fb7369deb",
+    "ref": "refs/heads/alchemy-native-state",
+    "change": {
+      "id": "19",
+      "url": "https://github.com/samebase/cloudflare-state-test/pull/19",
+      "headCommit": "362d6fcb3c9d10bbaa9195cdaaa1562fb7369deb"
+    },
+    "ci": {
+      "system": "github-actions",
+      "url": "https://github.com/samebase/cloudflare-state-test/actions/runs/51167231776/attempts/1"
+    }
+  }
+}
