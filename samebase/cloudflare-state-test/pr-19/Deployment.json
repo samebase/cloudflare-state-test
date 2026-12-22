@@ -3,7 +3,7 @@
   "fqn": "Deployment",
   "logicalId": "Deployment",
   "instanceId": "5eecc2492426240e37664266d68931d8",
-  "downstream": [],
+  "resourceType": "Convex.Deployment",
   "props": {
     "project": {
       "projectId": 3426180,
@@ -33,7 +33,7 @@
     "rootDir": "."
   },
   "providerVersion": 0,
-  "resourceType": "Convex.Deployment",
   "bindings": [],
+  "downstream": [],
   "removalPolicy": "destroy"
 }
