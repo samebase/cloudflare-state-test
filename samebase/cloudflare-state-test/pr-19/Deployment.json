@@ -1,5 +1,5 @@
 {
-  "status": "created",
+  "status": "deleting",
   "fqn": "Deployment",
   "logicalId": "Deployment",
   "instanceId": "5eecc2492426240e37664266d68931d8",
@@ -43,8 +43,8 @@
     "hash": "8778572c9381242317fbf7889ec01c2b401307abd4b13cfd1b1819509fb84bf2",
     "envNames": []
   },
-  "bindings": [],
-  "providerVersion": 0,
   "downstream": [],
+  "providerVersion": 0,
+  "bindings": [],
   "removalPolicy": "destroy"
 }
